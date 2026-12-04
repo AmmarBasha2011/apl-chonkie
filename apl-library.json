@@ -1,0 +1,20 @@
+{
+  "name": "chonkie",
+  "package": "chonkie",
+  "version": "1.0.0",
+  "title": "مكتبة chonkie — مكتبة chonkie للغة APL للغة APL",
+  "description": "مكتبة chonkie للغة APL. كلمات عربية للغة APL تلف حزمة chonkie.",
+  "entry": "chonkie_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "chonkie"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "chonkie"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-chonkie"
+}
